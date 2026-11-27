@@ -34,4 +34,3 @@
 - [ ] Eval set + results committed
 - [ ] At least one ADR
 - [ ] Sprint review + retro written
-- [ ] LinkedIn post published
